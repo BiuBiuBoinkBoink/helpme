@@ -1,0 +1,8 @@
+{
+  "name": "helpme",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "id": "33a008ff"
+}
